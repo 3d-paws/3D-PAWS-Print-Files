@@ -21,6 +21,10 @@ are the same for all three.
 | Flywheel | `flywheel.stl` | `Older sensor board/flywheel.stl` | Part of the printed shaft |
 | Base | `base.stl` | `Older sensor board/base.stl` | `Older sensor board/base.stl` |
 
+Since 12/7/26 both flywheels have a deeper magnet pocket, so the magnet sits
+flush with the bottom face instead of standing proud (3.3 mm deep for the main
+flywheel, 2.6 mm for the older board's). The old flywheels are in `Archive/`.
+
 The printed shaft tends to break along the threads, so use it only when the
 nylon set screw isn't available.
 
@@ -41,6 +45,8 @@ nylon set screw isn't available.
 |---|---|
 | `Tools/zeroing clip.stl` | Holds the rotor and pointer ring together while setting zero |
 | `Tools/solar noon alignment cap.stl` | Points the vane to true north at solar noon |
+| `Tools/magnet press cap.stl` | Magnet press, cap: pushes the magnet into the flywheel and stops when it's flush |
+| `Tools/magnet press sleeve.stl` | Magnet press, sleeve: slides over the shaft and bears on the flywheel disc. Squeeze cap and sleeve in a vise. Needed only if the magnet is too tight to press in by hand |
 
 `full vane.3mf` has the parts laid out for Bambu printers, one build plate per
 version. It still uses the old file names.
@@ -51,3 +57,6 @@ version. It still uses the old file names.
 renamed to match the manual. It also has two files that were replaced:
 `bearing holder with notes.stl` (replaced by the Anemometer's bearing holder) and
 `rotor.stl` (the old fallback rotor).
+
+The one-piece `wind vane magnet press tool.stl` that was in the top-level `Tools`
+folder was replaced by the two-piece magnet press above. It is in `Tools/Archive/`.
