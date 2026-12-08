@@ -40,3 +40,8 @@ the set screw isn't available.
 
 `Archive/` has the same STLs under their old names, from before they were
 renamed to match the manual.
+
+`hub.stl` and `base.stl` were re-exported 12/8/26 because slicers reported mesh
+errors (non-manifold edges and reversed faces). The shapes are exactly the same.
+The old hub is `Archive/threaded hub nylon threads.stl`; the old base is
+`Archive/base before mesh fix.stl`.
